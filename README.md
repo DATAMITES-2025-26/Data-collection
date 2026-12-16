@@ -1,7 +1,17 @@
+
 # Data-collection
 
 
 Rishi is working on this project
+
+this is  my  prashanth first project
+
+
+Data-collection
+
+
+
+Hi, This is Vaishnavi and I added the Calculator.
 
 this is  my  prashanth first project
 
