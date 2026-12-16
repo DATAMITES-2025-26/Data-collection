@@ -1,4 +1,8 @@
 
+
+# Data-collection
+we are learning data collection
+
  Data-collection
 
 
@@ -7,12 +11,19 @@
 
 I AM AN DEADPOOL 
 
+
 Data-collection
 
  Data-collection
 
 
  Data-collection
+
+
+ Data-collection
+
+Data-collection
+
 
 
 
@@ -45,6 +56,7 @@ this is revanth
 Hi, This is Vaishnavi and I added the Calculator.
 
 this is  my  prashanth first project
+
 
 
 
